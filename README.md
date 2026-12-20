@@ -3,7 +3,8 @@ Building Practical AI & Computer Vision Systems
 Hi, I'm Harkirat Singh — a BCA (AI & Machine Learning) undergraduate building end-to-end deep learning and software systems, with a focus on Computer Vision for semiconductor manufacturing.
 
 
-BCA AI & ML (Expected 2028) · PyTorch & Computer Vision · 0.8709 Test Macro-F1 on WM-811K
+BCA AI & ML (Expected 2028) 
+· PyTorch & Computer Vision · 0.8709 Test Macro-F1 on WM-811K
 
 
 ⸻

@@ -19,6 +19,7 @@ Open-source projects
 
 Project	What you can explore
 WM-811K Semiconductor Wafer Defect Classifier	End-to-end PyTorch ResNet-18 pipeline classifying 172,950 wafer maps across 9 defect classes using cv2.INTER_NEAREST 64×64 resizing, 3-channel one-hot encoding, and square-root class weighting (0.8709 Test Macro-F1, 97.05% Accuracy).
+
 Campus IT Lab Fault Tracking System	Team-built web portal enabling students and lab staff to report, categorize, and track hardware and software maintenance tickets across campus IT labs.
 
 ⸻
